@@ -1,0 +1,95 @@
+.Experience {
+    color: #212529;
+}
+
+.Experience .experience-wrapper {
+    max-width: 890px;
+}
+
+.section-highlight {
+    background: linear-gradient(to top, #ffc104 30%, transparent 30%);
+    padding: 0 0.25rem;
+}
+
+.experience-subtitle {
+    max-width: 650px;
+    font-size: 1.05rem;
+}
+
+.experience-card {
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #ffc104;
+}
+
+.company-name {
+    color: #5d4e3d;
+    font-size: 1.05rem;
+}
+
+.role-dates {
+    background-color: #f6edd4;
+    color: #5d4e3d;
+    font-weight: 600;
+    font-size: 0.88rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+}
+
+.experience-bullets {
+    padding-left: 1.25rem;
+    color: #343a40;
+}
+
+.experience-bullets li {
+    margin-bottom: 0.55rem;
+    line-height: 1.55;
+}
+
+.experience-bullets li:last-child {
+    margin-bottom: 0;
+}
+
+.inline-case-study-link {
+    color: #212529;
+    text-decoration: none;
+    background: linear-gradient(to top, #ffc104 35%, transparent 35%);
+    padding: 0 0.2rem;
+    transition: background-color 0.2s ease;
+}
+
+.inline-case-study-link:hover {
+    background-color: #ffc104;
+    color: #000;
+}
+
+.endorsement-box {
+    border: 1px solid rgba(255, 193, 4, 0.45);
+}
+
+.endorsement-quote-icon {
+    font-size: 2.25rem;
+    color: #eeb200;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.linkedin-recs-link {
+    color: #5d4e3d;
+    text-decoration: none;
+    border-bottom: 2px solid #ffc104;
+}
+
+.linkedin-recs-link:hover {
+    background-color: #ffc104;
+    color: #000;
+}
+
+.education-card {
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 767.98px) {
+    .endorsement-quote-icon {
+        font-size: 1.75rem;
+    }
+}

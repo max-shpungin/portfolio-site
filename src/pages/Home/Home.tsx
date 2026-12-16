@@ -1,68 +1,102 @@
-import IconPanel from '../../modules/IconPanel/IconPanel';
+import { Link } from "react-router-dom";
 
-import orangeCafe from '../../assets/orange_cafe.jpg';
-import './Home.css';
-import FeaturedWork from '../../modules/FeaturedWork/FeaturedWork';
+import FeaturedWork from "../../modules/FeaturedWork/FeaturedWork";
+import Experience from "../../modules/Experience/Experience";
+import IconPanel from "../../modules/IconPanel/IconPanel";
+
+import orangeCafe from "../../assets/orange_cafe.jpg";
+import "./Home.css";
+
+const PARTNER_BRANDS = [
+    "Envoy",
+    "Airbnb",
+    "Discover",
+    "Tableau",
+    "L'Oréal",
+    "Altice USA",
+    "Capital One",
+    "GitHub",
+    "Slack",
+];
 
 /** Main body content for home page
  * props:
  * state:
  */
-
 function Home() {
     return (
         <>
-            <img className='rounded-circle mx-auto d-block w-50 border border-warning border-5 max-image-size' src={orangeCafe} alt="" />
+            <img
+                className="rounded-circle mx-auto d-block w-50 border border-5 max-image-size profile-photo"
+                src={orangeCafe}
+                alt="Max Shpungin"
+            />
 
-            <div className="intro col-6 mx-auto m-5">
-                <h1 className="h1 fs-2"> Hey! I'm <span className='name'>Max Shpungin</span>, a software engineer with a background in digital analytics.</h1>
-                <br />
-                <p className='fw-semibold fs-3'> I love building <span className='cool-things'>cool things, my cat, and my
-                    <span className='wife'> wife</span>
-                </span>.
-                    <br /><br />
-                    <span className='fs-6'>
+            <div className="intro col-11 col-md-9 col-lg-7 mx-auto my-5">
+                <h1 className="h1 fs-2 lh-base">
+                    Hey! I&apos;m <span className="name">Max Shpungin</span>, a
+                    digital marketing analytics leader helping brands turn
+                    complex data into measurable growth.
+                </h1>
+
+                <p className="fs-5 text-secondary mt-3 mb-4 lh-base">
+                    Currently <strong>Head of Analytics</strong> at Flywheel
+                    Demand Generation and Principal Consultant at Working With
+                    Max — bringing 15+ years across enterprise measurement
+                    strategy, BigQuery data modeling, attribution, and martech
+                    architecture, backed by hands-on engineering skills.
+                </p>
+
+                <p className="fw-semibold fs-4 mb-4">
+                    I love{" "}
+                    <span className="cool-things">
+                        clean data, my cat, and my{" "}
+                        <span className="wife">wife</span>
+                    </span>
+                    .
+                    <span className="d-block fs-6 fw-normal text-secondary mt-1">
                         not necessarily in that order.
                     </span>
                 </p>
+
+                <div className="d-flex flex-wrap gap-3 align-items-center mb-4">
+                    <Link
+                        to="/case-study-envoy"
+                        className="btn hero-primary-cta fw-semibold px-4 py-2"
+                    >
+                        Read the Envoy Case Study{" "}
+                        <i
+                            className="bi bi-arrow-right ms-1"
+                            aria-hidden="true"
+                        />
+                    </Link>
+                    <a
+                        href="#experience"
+                        className="btn btn-outline-dark fw-semibold px-4 py-2"
+                    >
+                        View Experience &amp; Skills
+                    </a>
+                </div>
+
+                <div className="brands-strip pt-3 border-top">
+                    <span className="brands-label d-block small text-uppercase fw-semibold text-secondary mb-2">
+                        Selected brands I&apos;ve partnered with
+                    </span>
+                    <div className="d-flex flex-wrap gap-2">
+                        {PARTNER_BRANDS.map((brand) => (
+                            <span key={brand} className="brand-chip">
+                                {brand}
+                            </span>
+                        ))}
+                    </div>
+                </div>
             </div>
 
-            <IconPanel />
             <FeaturedWork />
+            <Experience />
+            <IconPanel />
         </>
     );
 }
 
-
 export default Home;
-
-//cards
-{/* <div className="container-fluid projects">
-                <div className="row row-cols-1 row-cols-md-2 g-3">
-                    <div className="col">
-
-                        <div className="card shadow-sm rounded-5 border-2">
-                            <img src={warbler} className="card-img-top rounded-top-5" alt="..." />
-                            <div className="card-body">
-                                <h5 className="card-title">Warbler</h5>
-                                <p className="card-text">A twitter clone except with warbles :D.</p>
-                                <a className="btn btn-outline-dark me-1" href="https://github.com/max-shpungin/warbler/">Github</a>
-                                <a className="btn btn-outline-primary" href="https://max-shpungin-warbler.onrender.com/">View on Render</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="col">
-
-                        <div className="card shadow-sm rounded-5 border-2">
-                            <img src={friender} className="card-img-top rounded-top-5" alt="..." />
-                            <div className="card-body">
-                                <h5 className="card-title mt-2">Friender</h5>
-                                <p className="card-text">A live chatroom built with websockets.</p>
-                                <a className="btn btn-outline-dark me-1" href="https://github.com/max-shpungin/friender-frontend">Github</a>
-                                <a className="btn btn-outline-primary" href="https://mes-friender-front.onrender.com/chatroom">View on Render</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div> */}
-

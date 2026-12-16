@@ -44,8 +44,8 @@ function AnalyticsDelivery() {
                                 Dashboards can help visualize performance, but
                                 the real value lies in{" "}
                                 <strong>identifying areas of friction.</strong>{" "}
-                                Analysing user behavior allows us to identify
-                                areas for A/b tests to improve our digital
+                                Analyzing user behavior allows us to identify
+                                areas for A/B tests to improve our digital
                                 properties.
                             </p>
 
@@ -74,7 +74,7 @@ function AnalyticsDelivery() {
                             className="delivery-image"
                             id="datalayer-output-example"
                             src={analyticsSegmentation}
-                            alt="an example dataLayer output"
+                            alt="Example analytics audience segmentation"
                         />
 
                         <button onClick={toggleAccordion} className="closeme">

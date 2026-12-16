@@ -34,11 +34,17 @@ function Header() {
                 <span className="fs-4"></span>
             </div>
             <div className="nav-container">
-                <div className="navLinks">
+                <nav className="navLinks" aria-label="Primary navigation">
                     <Link className="navinavi-link" to="/">
                         home
                     </Link>
-                </div>
+                    <Link className="navinavi-link" to="/case-study-envoy">
+                        envoy case study
+                    </Link>
+                    <Link className="navinavi-link" to="/#experience">
+                        experience
+                    </Link>
+                </nav>
                 <button className="contact" onClick={handleOpen}>
                     <span className="contact-text">
                         <strong>Contact Me</strong>

@@ -15,6 +15,7 @@ import outtro from "../../assets/outtro-forest.png";
 import ContactForm from "../../modules/Forms/ContactForm";
 import ModalForm from "../../modules/Modals/ModalForm/ModalForm";
 import { useState, MouseEvent } from "react";
+import { Link } from "react-router-dom";
 
 import "./CaseStudyEnvoy.css";
 
@@ -76,6 +77,9 @@ function Outtro() {
                     <a href="#top" className="outtro-button-top">
                             <span>Take me to the top!</span>
                     </a>
+                    <Link to="/" className="outtro-button-top mt-2">
+                            <span>Back to Home</span>
+                    </Link>
                     <ModalForm
                         form={<ContactForm handleSuccess={handleSuccess} name="contact-case-study" />}
                         showModal={showModal}

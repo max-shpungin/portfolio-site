@@ -47,6 +47,7 @@
     border: 1px solid #cac4ae;
     border-radius: 10px;
     background-color: #f6edd4;
+    overflow: hidden;
     z-index: 2;
     box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
 }
@@ -67,6 +68,8 @@ h4 {
 
 .delivery-image {
     width: 100%;
+    max-width: 100%;
+    height: auto;
     margin: 1rem;
     object-fit: cover;
     transform: scale(0.95);

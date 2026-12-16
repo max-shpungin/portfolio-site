@@ -19,7 +19,7 @@ function Approach() {
                         <img
                             src={one}
                             className="card-img-top rounded-2"
-                            alt="Live Music Project home page"
+                            alt="Step 1: Discover"
                         />
                         <div className="card-body">
                             <h5 className="card-title"> Discover </h5>
@@ -36,7 +36,7 @@ function Approach() {
                         <img
                             src={two}
                             className="card-img-top rounded-2"
-                            alt="Live Music Project home page"
+                            alt="Step 2: Design"
                         />
                         <div className="card-body">
                             <h5 className="card-title">Design</h5>
@@ -53,7 +53,7 @@ function Approach() {
                         <img
                             src={three}
                             className="card-img-top rounded-2"
-                            alt="Live Music Project home page"
+                            alt="Step 3: Deploy"
                         />
                         <div className="card-body">
                             <h5 className="card-title">Deploy</h5>
