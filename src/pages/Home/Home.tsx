@@ -5,18 +5,34 @@ import Experience from "../../modules/Experience/Experience";
 import IconPanel from "../../modules/IconPanel/IconPanel";
 
 import orangeCafe from "../../assets/orange_cafe.jpg";
+import envoyLogo from "../../assets/logos/envoy.svg";
+import airbnbLogo from "../../assets/logos/airbnb.svg";
+import discoverLogo from "../../assets/logos/discover.svg";
+import tableauLogo from "../../assets/logos/tableau.svg";
+import lorealLogo from "../../assets/logos/loreal.svg";
+import alticeLogo from "../../assets/logos/altice.png";
+import capitalOneLogo from "../../assets/logos/capital-one.svg";
+import githubLogo from "../../assets/logos/github.svg";
+import slackLogo from "../../assets/logos/slack.svg";
 import "./Home.css";
 
-const PARTNER_BRANDS = [
-    "Envoy",
-    "Airbnb",
-    "Discover",
-    "Tableau",
-    "L'Oréal",
-    "Altice USA",
-    "Capital One",
-    "GitHub",
-    "Slack",
+type PartnerBrand = {
+    name: string;
+    logo: string;
+    sizeClass?: string;
+    to?: string;
+};
+
+const PARTNER_BRANDS: PartnerBrand[] = [
+    { name: "Envoy", logo: envoyLogo, sizeClass: "brand-logo-md", to: "/case-study-envoy" },
+    { name: "Airbnb", logo: airbnbLogo, sizeClass: "brand-logo-md" },
+    { name: "Discover", logo: discoverLogo, sizeClass: "brand-logo-wide" },
+    { name: "Tableau", logo: tableauLogo, sizeClass: "brand-logo-md" },
+    { name: "L'Oréal", logo: lorealLogo, sizeClass: "brand-logo-wide" },
+    { name: "Altice USA", logo: alticeLogo, sizeClass: "brand-logo-tall" },
+    { name: "Capital One", logo: capitalOneLogo, sizeClass: "brand-logo-lg" },
+    { name: "GitHub", logo: githubLogo, sizeClass: "brand-logo-sm" },
+    { name: "Slack", logo: slackLogo, sizeClass: "brand-logo-md" },
 ];
 
 /** Main body content for home page
@@ -79,15 +95,38 @@ function Home() {
                 </div>
 
                 <div className="brands-strip pt-3 border-top">
-                    <span className="brands-label d-block small text-uppercase fw-semibold text-secondary mb-2">
+                    <span className="brands-label d-block small text-uppercase fw-semibold text-secondary mb-3">
                         Selected brands I&apos;ve partnered with
                     </span>
-                    <div className="d-flex flex-wrap gap-2">
-                        {PARTNER_BRANDS.map((brand) => (
-                            <span key={brand} className="brand-chip">
-                                {brand}
-                            </span>
-                        ))}
+                    <div className="brand-logos-grid">
+                        {PARTNER_BRANDS.map((brand) =>
+                            brand.to ? (
+                                <Link
+                                    key={brand.name}
+                                    to={brand.to}
+                                    className="brand-logo-tile brand-logo-tile-featured"
+                                    title={`${brand.name} — Read Case Study`}
+                                >
+                                    <img
+                                        src={brand.logo}
+                                        alt={brand.name}
+                                        className={`brand-logo-img ${brand.sizeClass ?? ""}`}
+                                    />
+                                </Link>
+                            ) : (
+                                <div
+                                    key={brand.name}
+                                    className="brand-logo-tile"
+                                    title={brand.name}
+                                >
+                                    <img
+                                        src={brand.logo}
+                                        alt={brand.name}
+                                        className={`brand-logo-img ${brand.sizeClass ?? ""}`}
+                                    />
+                                </div>
+                            )
+                        )}
                     </div>
                 </div>
             </div>

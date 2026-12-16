@@ -68,7 +68,16 @@
     border-radius: 999px;
 }
 
-.envoy-cta-btn {
+.btn.envoy-cta-btn {
+    --bs-btn-bg: #ffc104;
+    --bs-btn-border-color: #eeb200;
+    --bs-btn-color: #111;
+    --bs-btn-hover-bg: #eeb200;
+    --bs-btn-hover-border-color: #d9a100;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-bg: #d9a100;
+    --bs-btn-active-border-color: #c59200;
+    --bs-btn-active-color: #fff;
     background-color: #ffc104;
     border: 1px solid #eeb200;
     color: #111;
@@ -76,7 +85,7 @@
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.envoy-cta-btn:hover {
+.btn.envoy-cta-btn:hover {
     background-color: #eeb200;
     border-color: #d9a100;
     color: #fff;

@@ -35,7 +35,16 @@
     transition: 0.2s;
 }
 
-.hero-primary-cta {
+.btn.hero-primary-cta {
+    --bs-btn-bg: #ffc104;
+    --bs-btn-border-color: #eeb200;
+    --bs-btn-color: #111;
+    --bs-btn-hover-bg: #eeb200;
+    --bs-btn-hover-border-color: #d9a100;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-bg: #d9a100;
+    --bs-btn-active-border-color: #c59200;
+    --bs-btn-active-color: #fff;
     background-color: #ffc104;
     border: 1px solid #eeb200;
     color: #111;
@@ -43,7 +52,7 @@
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.hero-primary-cta:hover {
+.btn.hero-primary-cta:hover {
     background-color: #eeb200;
     border-color: #d9a100;
     color: #fff;
@@ -53,13 +62,68 @@
     letter-spacing: 0.05em;
 }
 
-.brand-chip {
-    display: inline-block;
-    font-size: 0.85rem;
-    font-weight: 500;
-    color: #495057;
+.brand-logos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.brand-logo-tile {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    padding: 0.45rem 0.9rem;
     background-color: #ffffff;
-    border: 1px solid rgba(0, 0, 0, 0.1);
-    padding: 0.2rem 0.65rem;
-    border-radius: 999px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 0.75rem;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.brand-logo-tile:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 193, 4, 0.75);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.brand-logo-tile-featured {
+    border-color: rgba(255, 193, 4, 0.85);
+    background-color: #fffdf5;
+}
+
+.brand-logo-img {
+    height: 22px;
+    width: auto;
+    max-width: 112px;
+    object-fit: contain;
+    display: block;
+    opacity: 0.92;
+    transition: opacity 0.2s ease;
+}
+
+.brand-logo-tile:hover .brand-logo-img {
+    opacity: 1;
+}
+
+.brand-logo-sm {
+    height: 20px;
+}
+
+.brand-logo-md {
+    height: 23px;
+}
+
+.brand-logo-lg {
+    height: 28px;
+}
+
+.brand-logo-wide {
+    height: 16px;
+    max-width: 118px;
+}
+
+.brand-logo-tall {
+    height: 30px;
 }
