@@ -65,8 +65,8 @@ const ROLES: RoleItem[] = [
                 <strong>Adobe Analytics</strong> solutions for top B2B and B2C
                 brands, including{" "}
                 <strong>
-                    Airbnb, Discover Financial Services, Tableau, Altice USA,
-                    and L&apos;Oréal
+                    Airbnb, Discover Financial Services, Tableau, Optimum
+                    (Altice USA), and L&apos;Oréal
                 </strong>
                 .
             </>,

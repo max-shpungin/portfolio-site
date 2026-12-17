@@ -10,7 +10,7 @@ import airbnbLogo from "../../assets/logos/airbnb.svg";
 import discoverLogo from "../../assets/logos/discover.svg";
 import tableauLogo from "../../assets/logos/tableau.svg";
 import lorealLogo from "../../assets/logos/loreal.svg";
-import alticeLogo from "../../assets/logos/altice.png";
+import optimumLogo from "../../assets/logos/optimum.png";
 import capitalOneLogo from "../../assets/logos/capital-one.svg";
 import githubLogo from "../../assets/logos/github.svg";
 import slackLogo from "../../assets/logos/slack.svg";
@@ -29,7 +29,7 @@ const PARTNER_BRANDS: PartnerBrand[] = [
     { name: "Discover", logo: discoverLogo, sizeClass: "brand-logo-wide" },
     { name: "Tableau", logo: tableauLogo, sizeClass: "brand-logo-md" },
     { name: "L'Oréal", logo: lorealLogo, sizeClass: "brand-logo-wide" },
-    { name: "Altice USA", logo: alticeLogo, sizeClass: "brand-logo-tall" },
+    { name: "Optimum", logo: optimumLogo, sizeClass: "brand-logo-optimum" },
     { name: "Capital One", logo: capitalOneLogo, sizeClass: "brand-logo-lg" },
     { name: "GitHub", logo: githubLogo, sizeClass: "brand-logo-sm" },
     { name: "Slack", logo: slackLogo, sizeClass: "brand-logo-md" },
